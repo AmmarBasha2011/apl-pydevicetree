@@ -1,20 +1,20 @@
 {
-  "name": "pydevicetree",
-  "package": "pydevicetree",
-  "version": "1.0.0",
-  "title": "مكتبة pydevicetree — مكتبة pydevicetree للغة APL للغة APL",
-  "description": "مكتبة pydevicetree للغة APL. كلمات عربية للغة APL تلف حزمة pydevicetree.",
-  "entry": "pydevicetree_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pydevicetree"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pydevicetree"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pydevicetree"
+ "name": "pydevicetree",
+ "package": "pydevicetree",
+ "version": "1.0.0",
+ "title": "مكتبة pydevicetree للغة APL",
+ "description": "مكتبة pydevicetree للغة APL. كلمات عربية للغة APL تلف حزمة pydevicetree.",
+ "entry": "pydevicetree_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pydevicetree"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pydevicetree"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pydevicetree"
 }
