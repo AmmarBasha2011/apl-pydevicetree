@@ -3,7 +3,7 @@
  "package": "pydevicetree",
  "version": "1.0.0",
  "title": "مكتبة pydevicetree للغة APL",
- "description": "مكتبة pydevicetree للغة APL. كلمات عربية للغة APL تلف حزمة pydevicetree.",
+ "description": "تحليل ملفات شجرة الأجهزة بأسماء عربية: العُقد والخصائص والتوجيهات.",
  "entry": "pydevicetree_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
